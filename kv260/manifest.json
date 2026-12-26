@@ -1,0 +1,10 @@
+{
+  "core_id": "intellivision",
+  "name": "Intellivision",
+  "category": "Console",
+  "repo": "KriSTer-devel/Intellivision_KriSTer",
+  "upstream_repo": "https://github.com/MiSTer-devel/Intv_MiSTer",
+  "upstream_commit": "808bbcb4acf3",
+  "status": "PORTED + XSIM ELAB/RUN + VERILATOR SV-LINT PASS (pending morning Vivado .bit.bin & KV260 HDMI test)",
+  "notes": "Ported from MiSTer-devel/Intv_MiSTer; fixed ADC_BUS inout."
+}
